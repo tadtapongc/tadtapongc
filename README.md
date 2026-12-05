@@ -1,22 +1,22 @@
 ### Hi, I'm Tadtapong 👋
 
-Second-year Computer Engineering student at **Chulalongkorn University** (Bangkok), interested in automation and building tools for real teams.
+Second-year Computer Engineering student at **Chulalongkorn University** (Bangkok), focused on workflow automation and building internal tools for real teams.
 
-I'm on the aero team of **Rapidamente Formula Student**, where I replaced our slow, manual simulation setup with a tool that generates ready-to-run simulations, and work hands-on in composites manufacturing.
+I'm on the aero team of **Rapidamente Formula Student**, where I replaced manual simulation setup with an automated pipeline and browser UI used for about 40 runs, built an optimizer that automatically designs race-car wings, and led in-house composites fabrication.
 
 ---
 
 #### 🔧 What I'm building
 
-**[RapidFOAM](https://github.com/tadtapongc/RapidFOAM)**: turns a 3D car model and a short config into an OpenFOAM simulation ready to run locally or on an HPC cluster. A browser-based Web Studio lets teammates upload a model, submit it to the cluster and watch progress and results live, without writing scripts. It stops each run once the result settles (or early if it's going wrong) and checks the 3D model and simulation grid for errors. Validated on standard test shapes against published wind-tunnel and textbook data. A teammate used it for about 40 runs to map our car's downforce and drag across car setups.
+**[RapidFOAM](https://github.com/tadtapongc/RapidFOAM)**: turns a 3D car model and a short config into an OpenFOAM simulation ready to run locally or on an HPC cluster. A browser-based Web Studio lets teammates upload a model, submit it to the cluster and watch progress and results live, without writing scripts. It stops each run once the result settles (or early if it's going wrong), checks the 3D model and simulation grid for errors, is validated against published wind-tunnel and textbook data, and runs 540+ automated CI tests on Windows and Linux. A teammate used it for about 40 runs to map our car's downforce and drag across car setups.
 
-**[RapidWing](https://github.com/tadtapongc/RapidWing)**: searches automatically for race-car wings with the most downforce for the least drag, using Bayesian optimization on top of RapidFOAM. It filters out invalid or rule-breaking designs in about 15 ms, before any simulation time is spent. In active development.
+**[RapidWing](https://github.com/tadtapongc/RapidWing)**: searches automatically for race-car wings with the most downforce for the least drag, using multi-objective Bayesian optimization on top of RapidFOAM. Filters out invalid or rule-breaking designs in about 15 ms, stores trials in SQLite for resumable searches, and is packaged in Docker / Apptainer to run reproducibly on an older HPC cluster OS.
 
 ---
 
 #### 🧰 Tools I work with
 
-Python · C++ · FastAPI · OpenFOAM · Ansys Fluent · ParaView · SLURM / HPC · Linux · Docker / Apptainer · Git · GitHub Actions · pytest · SolidWorks · composites (resin infusion, vacuum bagging)
+Python · C++ · SQL · FastAPI (REST APIs) · pytest · GitHub Actions · Git · Linux · Docker / Apptainer · SSH / SLURM · SQLite · NumPy / SciPy · BoTorch · Optuna · OpenFOAM · Ansys Fluent · ParaView · SolidWorks · composites (resin infusion, vacuum bagging)
 
 ---
 
